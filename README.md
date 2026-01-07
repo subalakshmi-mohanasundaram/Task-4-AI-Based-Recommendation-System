@@ -47,4 +47,4 @@ This task helped in understanding recommendation system concepts, data mapping, 
 
 ## Output
 
-(Output screenshot is attached below)
+<img width="1919" height="977" alt="Image" src="https://github.com/user-attachments/assets/fc8e4739-7ad5-447a-8395-64d603137719" />
